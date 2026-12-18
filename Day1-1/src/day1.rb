@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-class Day1
+class Day2
   def self.load(path)
     new(File.readlines(path, chomp: true).map(&:to_i))
   end
@@ -31,7 +31,7 @@ end
 
 if __FILE__ == $PROGRAM_NAME
   path = ARGV[0] || File.expand_path("../data/data.txt", __dir__)
-  day = Day1.load(path)
+  day = Day2.load(path)
   puts day.three_most_frequent_numbers
   puts day.multiply_three_most_frequent_numbers
   puts day.three_least_common_numbers
