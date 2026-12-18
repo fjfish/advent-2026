@@ -43,7 +43,7 @@ class Day2
       max_route << next_letter * tally[next_letter]
       distances = descending_distances_from(next_letter)
       next_letter = distances.find { |dist| tally[dist.first] }
-      next_letter = next_letter.first if next_letter
+      next_letter = next_letter.first
     end until next_letter == first_letter
   end
 
