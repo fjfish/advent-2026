@@ -16,7 +16,7 @@ class Day1Test < Minitest::Test
     assert_equal 100, day.numbers.first
   end
 
-  def example_data = [1,2,3,4,4,4,5,5,6,6,6,7,9]
+  def example_data = [4,4,4,5,5,6,6,6,7,9,10]
 
   def test_three_most_frequent_numbers
     day = Day1.new(example_data)
@@ -25,7 +25,7 @@ class Day1Test < Minitest::Test
 
   def test_three_least_common_numbers
     day = Day1.new(example_data)
-    assert_equal [1,2,3], day.three_least_common_numbers
+    assert_equal [7,9,10], day.three_least_common_numbers
   end
 
   def test_multiply_three_most_frequent_numbers
@@ -35,7 +35,7 @@ class Day1Test < Minitest::Test
 
   def test_multiply_three_least_common_numbers
     day = Day1.new(example_data)
-    assert_equal 6, day.multiply_three_least_common_numbers
+    assert_equal [7,9,10].reduce(:*), day.multiply_three_least_common_numbers
   end
 
 end

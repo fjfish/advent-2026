@@ -20,7 +20,7 @@ class Day1
   end
 
   def three_least_common_numbers
-    numbers.tally.sort_by(&:first).take(3).map(&:first)
+    numbers.tally.sort_by(&:last).take(3).map(&:first)
   end
 
   def multiply_three_least_common_numbers
