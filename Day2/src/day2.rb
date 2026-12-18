@@ -44,7 +44,7 @@ class Day2
       distances = descending_distances_from(next_letter)
       next_letter = distances.find { |dist| tally[dist.first] }
       next_letter = next_letter.first if next_letter
-    end until next_letter == first_letter || next_letter.nil?
+    end until next_letter == first_letter
   end
 
   def descending_distances_from(letter)
