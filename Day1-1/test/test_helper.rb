@@ -7,4 +7,3 @@ require "minitest/reporters"
 
 Minitest::Reporters.use! Minitest::Reporters::DefaultReporter.new(color: true)
 
-DATA_DIR = File.expand_path("../data", __dir__)

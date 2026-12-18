@@ -4,6 +4,8 @@ require_relative "test_helper"
 require "day2"
 
 class Day2Test < Minitest::Test
+  DATA_DIR = File.expand_path("../data", __dir__)
+
   def test_loads_the_puzzle_input
     day = Day2.load(File.join(DATA_DIR, "data.txt"))
     refute_empty day.route

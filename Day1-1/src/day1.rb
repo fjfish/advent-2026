@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-class Day2
+class Day1
   def self.load(path)
     new(File.readlines(path, chomp: true).map(&:to_i))
   end
